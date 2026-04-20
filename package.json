@@ -1,0 +1,15 @@
+{
+  "name": "lab2.2",
+  "version": "1.0.0",
+  "description": "Lab 2 Boundary Value Analysis deliverables",
+  "main": "scripts/lab2-bva-books.js",
+  "scripts": {
+    "lab2": "node scripts/lab2-bva-books.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
